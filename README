@@ -1,0 +1,48 @@
+- Petshop Online - Fase 2
+
+Este projeto faz parte da disciplina de Fundamentos de Sistemas Web (Fase 2). O objetivo é desenvolver a estrutura e o conteúdo de um e-commerce para petshop, utilizando HTML5 semântico e CSS.
+
+- Como visualizar o projeto
+
+O site está publicado e pode ser acessado através do link abaixo:
+ [Link do GitHub Pages Aqui]
+
+- Tecnologias Utilizadas
+
+HTML5: Estruturação semântica da página.
+
+CSS3: Estilização visual (cores, fontes e layout).
+
+GitHub Pages: Hospedagem e publicação do projeto.
+
+- O que foi implementado (Fase 2)
+
+Nesta etapa, o foco foi a organização do conteúdo e a usabilidade:
+
+Semântica HTML5: Uso de tags como <header>, <nav>, <main>, <section>, <article> e <footer>.
+
+- Catálogo de Produtos:
+
+Categorias: Acessórios, Rações e Higiene.
+
+Produtos: Total de 6 itens com imagem, descrição e preço.
+
+Tabela de Serviços: Tabela detalhando os serviços de Banho e Tosa, incluindo informações sobre tele-busca.
+
+Formulário de Contato: Campos de Nome, E-mail e Mensagem para interação com o usuário.
+
+Estilização: Aplicação de CSS para tornar a interface mais amigável e profissional.
+
+- Estrutura de Arquivos
+
+index.html: Arquivo principal com a estrutura do site.
+
+assets/ ou img/: Pasta contendo as imagens dos produtos (coleira, ração, shampoo, etc.).
+
+style.css: (Opcional, se estiver usando arquivo separado) Estilos do projeto.
+
+- Estudante
+
+Nome: Everton Dorneles Fontoura
+
+Instituição: PUCRS

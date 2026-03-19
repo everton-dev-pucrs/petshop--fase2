@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop Everton - Porto Alegre</title>
+    <!-- Bootstrap para o layout responsivo e moderno -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2c3e50; /* Azul escuro profissional */
+            --accent: #e67e22;  /* Laranja para destaque */
+            --bg-light: #f4f7f6;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+        }
+
+        /* Header com estilo Gaúcho */
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 30px 0;
+            border-bottom: 5px solid var(--accent);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .relogio-container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+        }
+
+        /* Estilização dos Cards de Produtos (Fase 1) */
+        .section-title {
+            border-left: 5px solid var(--accent);
+            padding-left: 15px;
+            margin: 40px 0 25px;
+            font-weight: bold;
+            color: var(--primary);
+            text-transform: uppercase;
+        }
+
+        .card-produto {
+            border: none;
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background: white;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-produto:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+        }
+
+        .img-wrapper {
+            height: 200px;
+            border-radius: 12px 12px 0 0;
+            overflow: hidden;
+            background-color: #f0f0f0;
+        }
+
+        .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 20px;
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        .preco {
+            color: var(--accent);
+            font-size: 1.4rem;
+            font-weight: 800;
+        }
+
+        /* Seção de Serviços (Tabela da Fase 1) */
+        .table-servicos {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .table thead {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        /* Formulário de Agendamento */
+        .form-section {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .btn-confirmar {
+            background-color: var(--accent);
+            border: none;
+            color: white;
+            font-weight: bold;
+            padding: 12px;
+            transition: 0.3s;
+        }
+
+        .btn-confirmar:hover {
+            background-color: #d35400;
+            transform: scale(1.02);
+        }
+
+        footer {
+            background: #222;
+            color: #bbb;
+            padding: 30px 0;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <div>
+            <h1 class="fw-bold m-0">🐾 PetShop Everton</h1>
+            <p class="m-0 opacity-75">Qualidade e carinho pro teu guri de quatro patas!</p>
+        </div>
+        <div class="relogio-container mt-3 mt-md-0">
+            <div id="saudacao" class="small fw-bold">Carregando...</div>
+            <div id="relogio" class="h4 m-0" style="color: var(--accent); font-family: 'Courier New', Courier, monospace;">00:00:00</div>
+        </div>
+    </div>
+</header>
+
+<main class="container my-5">
+
+    <!-- Seção: Rações (Conforme Fase 1) -->
+    <section id="racoes">
+        <h2 class="section-title">Rações Selecionadas</h2>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <article class="card-produto shadow-sm">
+                    <div class="img-wrapper">
+                        <img src="racao-cao.jpg" alt="Saco de ração para cães">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Ração Premium Cães</h5>
+                        <p class="text-muted small">Proteína de alta qualidade para cães adultos.</p>
+                        <p class="preco">R$ 189,90</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <article class="card-produto shadow-sm">
+                    <div class="img-wrapper">
+                        <img src="racao-gato.jpg" alt="Saco de ração para gatos">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Ração Gourmet Gatos</h5>
+                        <p class="text-muted small">Sabor salmão e controle de bolas de pelo.</p>
+                        <p class="preco">R$ 145,00</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Acessórios (Conforme Fase 1) -->
+    <section id="acessorios">
+        <h2 class="section-title">Acessórios</h2>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <article class="card-produto shadow-sm">
+                    <div class="img-wrapper">
+                        <img src="coleira.jpg" alt="Coleira de couro">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Coleira de Couro RS</h5>
+                        <p class="text-muted small">Resistente e confortável para o passeio.</p>
+                        <p class="preco">R$ 45,00</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <article class="card-produto shadow-sm">
+                    <div class="img-wrapper">
+                        <img src="roupinha.jpg" alt="Roupinha de lã">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Capa de Lã Térmica</h5>
+                        <p class="text-muted small">Ideal para o inverno gaúcho.</p>
+                        <p class="preco">R$ 79,90</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Higiene (Conforme Fase 1) -->
+    <section id="higiene">
+        <h2 class="section-title">Higiene</h2>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <article class="card-produto shadow-sm">
+                    <div class="img-wrapper">
+                        <img src="shampoo.jpg" alt="Frasco de Shampoo">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Shampoo Pelos Brilhantes</h5>
+                        <p class="text-muted small">PH neutro e fragrância duradoura.</p>
+                        <p class="preco">R$ 32,50</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <article class="card-produto shadow-sm">
+                    <div class="img-wrapper">
+                        <img src="tapete.jpg" alt="Tapete higiênico">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Tapete Higiênico Premium</h5>
+                        <p class="text-muted small">Pacote com 30 unidades ultra-absorventes.</p>
+                        <p class="preco">R$ 89,00</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tabela de Serviços (Meta da Fase 1) -->
+    <section id="servicos" class="mt-5">
+        <h2 class="section-title">Serviços e Logística</h2>
+        <div class="table-servicos p-2">
+            <table class="table table-hover align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th>Serviço</th>
+                        <th>Descrição</th>
+                        <th>Tele-Busca</th>
+                        <th>Valor Base</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Banho</strong></td>
+                        <td>Banho completo com secagem e perfume.</td>
+                        <td>Sim</td>
+                        <td>R$ 50,00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tosa Máquina</strong></td>
+                        <td>Corte padrão conforme a raça.</td>
+                        <td>Sim</td>
+                        <td>R$ 75,00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tosa Tesoura</strong></td>
+                        <td>Acabamento detalhado e artesanal.</td>
+                        <td>Sim</td>
+                        <td>R$ 95,00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Formulário de Agendamento (Interatividade Fase 2) -->
+    <section id="agendamento" class="mt-5">
+        <div class="form-section">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Agende um Horário</h2>
+                <p class="text-muted">Preencha os dados e nós entraremos em contato.</p>
+            </div>
+            <form id="formPet">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="nomePet" class="form-label fw-bold">Nome do seu Pet</label>
+                        <input type="text" class="form-control form-control-lg" id="nomePet" placeholder="Ex: Guri, Prenda..." required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="tipoServico" class="form-label fw-bold">Serviço</label>
+                        <select class="form-select form-select-lg" id="tipoServico" required>
+                            <option value="">Escolha o serviço...</option>
+                            <option value="Banho">Banho</option>
+                            <option value="Tosa">Tosa</option>
+                            <option value="Completo">Banho + Tosa</option>
+                        </select>
+                    </div>
+                    <div class="col-12 mt-4">
+                        <button type="submit" class="btn btn-confirmar w-100 py-3 text-uppercase">Enviar Solicitação</button>
+                    </div>
+                </div>
+            </form>
+            <!-- Alerta de Sucesso Dinâmico -->
+            <div id="sucesso" class="alert alert-success mt-4 d-none border-0 shadow-sm">
+                <h5 class="alert-heading fw-bold mb-1">Bah, feito!</h5>
+                O agendamento do(a) <strong id="resumoNome"></strong> foi recebido. Entraremos em contato em breve!
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="text-center">
+    <div class="container">
+        <p class="mb-1 fw-bold">© 2024 PetShop Everton - Porto Alegre, RS</p>
+        <p class="small text-muted mb-0">Projeto para a disciplina de Fundamentos de Sistemas Web - PUCRS</p>
+        <p class="small text-muted">Estudante: Everton Dorneles Fontoura</p>
+    </div>
+</footer>
+
+<script>
+    // Relógio em Tempo Real e Saudação Personalizada
+    function atualizarRelogio() {
+        const agora = new Date();
+        const displayRelogio = document.getElementById('relogio');
+        const displaySaudacao = document.getElementById('saudacao');
+        
+        displayRelogio.innerText = agora.toLocaleTimeString('pt-BR');
+
+        const hora = agora.getHours();
+        let saudacao = "";
+
+        if (hora >= 5 && hora < 12) saudacao = "BOM DIA, VIVENTE!";
+        else if (hora >= 12 && hora < 18) saudacao = "BOA TARDE, TCHÊ!";
+        else saudacao = "BOA NOITE, GURI!";
+
+        displaySaudacao.innerText = saudacao;
+    }
+
+    // Gerenciamento do Formulário
+    const form = document.getElementById('formPet');
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const nome = document.getElementById('nomePet').value;
+        const alerta = document.getElementById('sucesso');
+        const resumo = document.getElementById('resumoNome');
+
+        resumo.innerText = nome;
+        alerta.classList.remove('d-none');
+        
+        this.reset();
+
+        // Esconde o alerta após 6 segundos
+        setTimeout(() => {
+            alerta.classList.add('d-none');
+        }, 6000);
+    });
+
+    // Inicialização
+    setInterval(atualizarRelogio, 1000);
+    atualizarRelogio();
+</script>
+
+</body>
+</html>
